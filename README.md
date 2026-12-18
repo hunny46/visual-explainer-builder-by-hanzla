@@ -1,4 +1,4 @@
-# Visual Explainer Builder
+# Visual Explainer Builder by Hanzla
 
 Storyboard an explainer that turns a hard-to-understand process into a sequence of visible changes.
 
